@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SoundAssurance">
+  <rect width="64" height="64" rx="14" fill="#102033"/>
+  <path d="M32 9.5 47 16v13.2c0 10.4-6.4 19.1-15 22.8C23.4 48.3 17 39.6 17 29.2V16L32 9.5z" fill="none" stroke="#7dcdc8" stroke-width="3"/>
+  <path d="M21.5 30.5c4.4 6.4 16.6 6.4 21 0" fill="none" stroke="#d7c09a" stroke-width="3" stroke-linecap="round"/>
+</svg>
