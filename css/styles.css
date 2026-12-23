@@ -995,3 +995,11 @@ textarea {
 .name-link:hover {
   text-decoration: underline;
 }
+
+.wave-divider {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 0 1rem;
+}
