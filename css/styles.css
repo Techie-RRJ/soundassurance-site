@@ -329,7 +329,7 @@ a:hover {
   color: #e7dfd2;
 }
 
-.ownership-line {
+.lead-line {
   margin: 0 0 1.4rem;
   padding: 0.85rem 1rem;
   border-left: 3px solid var(--brass);
@@ -880,14 +880,6 @@ textarea {
 .site-footer li {
   margin: 0.35rem 0;
 }
-
-.ownership-footer {
-  margin: 1.4rem 0 0;
-  padding-top: 1rem;
-  border-top: 1px solid rgba(246, 241, 232, 0.14);
-  font-weight: 600;
-}
-
 .fine-print {
   margin: 0.4rem 0 0;
   color: #c9bfb0;
