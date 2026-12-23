@@ -329,15 +329,6 @@ a:hover {
   color: #e7dfd2;
 }
 
-.lead-line {
-  margin: 0 0 1.4rem;
-  padding: 0.85rem 1rem;
-  border-left: 3px solid var(--brass);
-  background: rgba(255, 253, 249, 0.06);
-  color: #f6f1e8;
-  font-weight: 600;
-}
-
 .hero-actions,
 .button-row {
   display: flex;
