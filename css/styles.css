@@ -636,7 +636,7 @@ a:hover {
 }
 
 .page-hero p {
-  max-width: 44rem;
+  max-width: none;
   color: var(--slate);
 }
 
