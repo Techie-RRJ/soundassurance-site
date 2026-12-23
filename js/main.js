@@ -36,7 +36,7 @@
         message
       ].join("\n");
       window.location.href =
-        "mailto:rhonda@soundassurance.com?subject=" +
+        "mailto:info@soundassurance.com?subject=" +
         encodeURIComponent(subject) +
         "&body=" +
         encodeURIComponent(body);
